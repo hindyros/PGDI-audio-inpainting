@@ -1,0 +1,82 @@
+[
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0009.wav",
+    "duration": 4.645,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0008.wav",
+    "duration": 4.499,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0018.wav",
+    "duration": 2.063,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0019.wav",
+    "duration": 3.573,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0017.wav",
+    "duration": 2.963,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0003.wav",
+    "duration": 4.825,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0002.wav",
+    "duration": 4.929,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0016.wav",
+    "duration": 4.03,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0000.wav",
+    "duration": 4.977,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0014.wav",
+    "duration": 3.098,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0015.wav",
+    "duration": 4.195,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0001.wav",
+    "duration": 4.462,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0005.wav",
+    "duration": 3.994,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0011.wav",
+    "duration": 4.099,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0010.wav",
+    "duration": 3.568,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0004.wav",
+    "duration": 4.35,
+    "text": ""
+  }
+]

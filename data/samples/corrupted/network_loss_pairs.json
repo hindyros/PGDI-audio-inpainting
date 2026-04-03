@@ -1,0 +1,402 @@
+[
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0009.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0009_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0009.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0009_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0009.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0009_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0009.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0009_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0008.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0008_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0008.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0008_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0008.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0008_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0008.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0008_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0018.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0018_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0018.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0018_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0018.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0018_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0018.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0018_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0019.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0019_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0019.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0019_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0019.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0019_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0019.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0019_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0017.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0017_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0017.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0017_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0017.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0017_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0017.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0017_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0003.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0003_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0003.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0003_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0003.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0003_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0003.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0003_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0002.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0002_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0002.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0002_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0002.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0002_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0002.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0002_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0016.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0016_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0016.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0016_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0016.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0016_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0016.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0016_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0000.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0000_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0000.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0000_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0000.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0000_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0000.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0000_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0014.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0014_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0014.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0014_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0014.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0014_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0014.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0014_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0015.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0015_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0015.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0015_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0015.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0015_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0015.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0015_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0001.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0001_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0001.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0001_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0001.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0001_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0001.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0001_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0005.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0005_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0005.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0005_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0005.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0005_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0005.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0005_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0011.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0011_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0011.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0011_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0011.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0011_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0011.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0011_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0010.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0010_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0010.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0010_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0010.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0010_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0010.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0010_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0004.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0004_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0004.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0004_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0004.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0004_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0004.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0004_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0012.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0012_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0012.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0012_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0012.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0012_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0012.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0012_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0006.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0006_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0006.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0006_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0006.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0006_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0006.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0006_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0007.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0007_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0007.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0007_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0007.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0007_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0007.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0007_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0013.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0013_burst_20ms.wav",
+    "pattern": "burst_20ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0013.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0013_burst_60ms.wav",
+    "pattern": "burst_60ms"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0013.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0013_random_5pct.wav",
+    "pattern": "random_5pct"
+  },
+  {
+    "clean": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0013.wav",
+    "corrupted": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/corrupted/synthetic_0013_gap_0.5s.wav",
+    "pattern": "gap_0.5s"
+  }
+]

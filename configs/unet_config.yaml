@@ -1,0 +1,71 @@
+# U-Net Backbone Configuration (PGDI Paper)
+model:
+  backbone: unet
+  in_channels: 1
+  out_channels: 1
+  # Half channels of original Ho et al. UNet
+  base_channels: 128
+  channel_mult: [1, 2, 4]        # 3 resolutions: 80xL, 40xL/2, 20xL/4
+  attention_resolutions: [2, 4]
+  num_res_blocks: 2
+  dropout: 0.1
+  use_wavlm: true
+  wavlm_model: "microsoft/wavlm-base-plus"
+  wavlm_embed_dim: 768
+
+mel:
+  sample_rate: 16000
+  n_fft: 640
+  hop_length: 160
+  n_mels: 80
+  fmin: 20
+  fmax: 8000
+  # Normalize to [-1, 1] with log compression
+  log_mel: true
+  normalize: true
+
+diffusion:
+  num_timesteps: 1000
+  beta_schedule: linear
+  beta_start: 0.0001
+  beta_end: 0.02
+  # Conditioning dropout for classifier-free guidance
+  cond_dropout_prob: 0.2
+
+training:
+  batch_size: 32
+  learning_rate: 2.0e-4
+  optimizer: adam
+  max_steps: 5000000
+  grad_clip: 1.0
+  save_every: 50000
+  log_every: 1000
+  warmup_steps: 10000
+
+# Gap sizes for network packet loss simulation
+masking:
+  # Gaps simulating connectivity loss (seconds)
+  gap_sizes: [0.1, 0.2, 0.25, 0.3, 0.5, 1.0]
+  # Random burst loss patterns for network simulation
+  packet_loss_rate: 0.05
+  burst_length_ms: 20  # typical 20ms RTP packets
+
+guidance:
+  # Classifier-free guidance weight
+  w1: 1.0
+  # ASR/Phoneme guidance weight
+  w2: 1.0
+  # Timestep below which phoneme guidance is active
+  asr_start_t: 200
+  use_gradient_normalization: true
+
+vocoder:
+  type: hifigan
+  checkpoint: null  # path to HiFi-GAN checkpoint
+
+data:
+  train_manifest: data/manifests/train.json
+  val_manifest: data/manifests/val.json
+  test_manifest: data/manifests/test.json
+  max_audio_length: 10.0  # seconds
+  min_audio_length: 1.0

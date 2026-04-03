@@ -1,0 +1,67 @@
+# Diffusion Transformer (DiT) Backbone Configuration (PGDI Paper)
+# DiT outperforms U-Net across all conditions per paper results
+model:
+  backbone: dit
+  # Input: concatenation of noisy mel + masked mel = 2 * n_mels channels
+  in_channels: 2
+  out_channels: 1
+  # Transformer hyperparameters
+  hidden_size: 512
+  depth: 12
+  num_heads: 8
+  mlp_ratio: 4.0
+  dropout: 0.1
+  # DiT uses zero-initialized adaptive LayerNorm (adaLN-Zero)
+  use_ada_ln: true
+  # No external speaker embedding needed — context from concatenation
+  use_speaker_embed: false
+  patch_size: [1, 4]  # (time, freq)
+
+mel:
+  sample_rate: 16000
+  n_fft: 640
+  hop_length: 160
+  n_mels: 80
+  fmin: 20
+  fmax: 8000
+  log_mel: true
+  normalize: true
+
+diffusion:
+  num_timesteps: 1000
+  beta_schedule: linear
+  beta_start: 0.0001
+  beta_end: 0.02
+  cond_dropout_prob: 0.2
+
+training:
+  batch_size: 32
+  learning_rate: 2.0e-4
+  optimizer: adam
+  max_steps: 5000000
+  grad_clip: 1.0
+  save_every: 50000
+  log_every: 1000
+  warmup_steps: 10000
+
+masking:
+  gap_sizes: [0.1, 0.2, 0.25, 0.3, 0.5, 1.0]
+  packet_loss_rate: 0.05
+  burst_length_ms: 20
+
+guidance:
+  w1: 1.0
+  w2: 1.0
+  asr_start_t: 200
+  use_gradient_normalization: true
+
+vocoder:
+  type: hifigan
+  checkpoint: null
+
+data:
+  train_manifest: data/manifests/train.json
+  val_manifest: data/manifests/val.json
+  test_manifest: data/manifests/test.json
+  max_audio_length: 10.0
+  min_audio_length: 1.0

@@ -1,0 +1,22 @@
+[
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0012.wav",
+    "duration": 2.083,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0006.wav",
+    "duration": 4.282,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0007.wav",
+    "duration": 2.25,
+    "text": ""
+  },
+  {
+    "audio_path": "/Users/hindy/Desktop/PGDI-audio-inpainting/data/samples/clean/synthetic_0013.wav",
+    "duration": 3.912,
+    "text": ""
+  }
+]
